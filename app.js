@@ -1,15 +1,27 @@
-// var word = "cat"
-// var new_word = ""
 
-// for(var i = word.length{
+// var word = prompt("Enter a word:");
+
+// var reversed = "";
+
+
+// for (var i = word.length - 1; i >= 0; i--) {
+//     reversed += word[i];
 
 // }
-// for(var ){
-
+// if (word === reversed) {
+//     console.log("palindrome")
+// } else {
+//     console.log("Not palendrome")
 // }
 
-var num = ["a","b","c","d"]
-for(var i = num.length - 1; i >= 0; i--){
-console.log(num[i])
+var word = prompt("Enter a word:");
+
+var reverse = word.reverse()
+
+
+
+if (word === reverse) {
+    console.log("palindrome")
+} else {
+    console.log("Not palendrome")
 }
-
