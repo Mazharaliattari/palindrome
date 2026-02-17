@@ -1,4 +1,6 @@
 
+//without method//
+
 // var word = prompt("Enter a word:");
 
 // var reversed = "";
@@ -14,14 +16,18 @@
 //     console.log("Not palendrome")
 // }
 
-var word = prompt("Enter a word:");
 
-var reverse = word.reverse()
+//with method//
+
+var word = prompt("Enter a word to check if it is a palindrome or not.");
+
+var reverse = word.split('').reverse().join('')
+console.log(reverse)
 
 
 
 if (word === reverse) {
-    console.log("palindrome")
+    console.log("This word " + word + " is palindrome")
 } else {
-    console.log("Not palendrome")
+    console.log("This word " + word + " is not palindrome")
 }
